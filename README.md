@@ -28,5 +28,5 @@
 - Mỗi PR (Pull Request) phải mention ít nhất 1 issue.
 
 ### Liên kết nhanh
-- [Kanban Board](https://github.com/users/tiennguyen0902/projects/<SỐ_PROJECT>)
+- [Kanban Board](https://github.com/users/tiennguyen0902/projects/1)
 - [Issue Templates](https://github.com/tiennguyen0902/tms-requirements/issues/new/choose)
