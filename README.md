@@ -17,7 +17,6 @@
 | In Analysis | BA đang phân tích |
 | Specified | Đã có acceptance criteria |
 | In Development | Developer đang code |
-Chương 5. Công cụ hỗ trợ quản lý yêu cầu
 | In Review | QA đang test |
 | Done | Đã hoàn thành, đã merge |
 ### Traceability
